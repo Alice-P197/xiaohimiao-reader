@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.0.0/XiaoHeiMiao-Reader-v1.0.0.exe",
-  "size": 3149824,
-  "sha256": "628B50ABD132548EC84D28C01B9D55877BF1E27198A8F29BA1B1AA0538523B18",
-  "notes": "首个公开版本：多标签阅读、目录导航、LaTeX 公式、预览与源码双模式、浅色与深色主题。"
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.1.0/XiaoHeiMiao-Reader-v1.1.0.exe",
+  "size": 3268608,
+  "sha256": "DED2DA8D05C11BB155D255DF87D4D61D5A2BB8990CFDA6CD829D69EC0A27B4B1",
+  "notes": "新增九套文档模板、五套代码块皮肤与六套页码/页眉页脚样式；A4 分页与 PDF 导出同步页码，帮助页重排。"
 }
