@@ -6,7 +6,9 @@
 <title>小黑喵阅读器 · 轻量 Windows Markdown 阅读器</title>
 <meta name="description" content="小黑喵阅读器是一款轻量的 Windows Markdown 阅读器：多标签、目录导航、LaTeX 公式、预览与源码双模式，单文件约 3.90 MB。">
 <meta name="theme-color" content="#f6f8fc">
-<link rel="icon" href="assets/logo.png">
+<link rel="icon" href="assets/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon.png?v=3" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/touch-icon.png?v=3">
 <style>
 :root{
   --paper:#f6f8fc;
@@ -51,8 +53,8 @@ img{display:block;max-width:100%}
   border-bottom:1px solid rgba(227,233,242,.8);
 }
 .nav-inner{height:68px;display:flex;align-items:center;gap:28px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:750;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
-.brand img{width:34px;height:34px;object-fit:contain}
+.brand{display:flex;align-items:center;gap:8px;font-weight:750;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.brand img{width:42px;height:42px;object-fit:contain;margin-left:-5px}
 .brand span{font-size:17px}
 .nav-links{display:flex;align-items:center;gap:26px;margin-left:26px}
 .nav-links a{text-decoration:none;color:#4c5b70;font-size:14px;font-weight:550}
@@ -170,7 +172,7 @@ h2{margin:0;font-size:clamp(30px,3.6vw,42px);line-height:1.16;letter-spacing:-.0
 footer{border-top:1px solid var(--line);background:rgba(255,255,255,.55)}
 .foot{display:flex;align-items:flex-start;justify-content:space-between;gap:32px;padding:38px 0 34px}
 .foot-brand{display:flex;gap:12px;align-items:center;max-width:360px}
-.foot-brand img{width:38px;height:38px;object-fit:contain}
+.foot-brand img{width:42px;height:42px;object-fit:contain}
 .foot-brand strong{display:block;font-size:14px;margin-bottom:2px}
 .foot-brand span{display:block;color:#7a889b;font-size:11.5px;line-height:1.6}
 .foot-links{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:12.5px;color:#61718a}
@@ -196,6 +198,7 @@ footer{border-top:1px solid var(--line);background:rgba(255,255,255,.55)}
 @media (max-width:620px){
   .wrap{width:calc(100% - 32px)}
   .nav-inner{height:62px;gap:16px}
+  .brand img{width:36px;height:36px;margin-left:-3px}
   .brand span{font-size:15px}
   .ver{display:none}
   .hero{padding:48px 0 26px}
@@ -215,7 +218,7 @@ footer{border-top:1px solid var(--line);background:rgba(255,255,255,.55)}
 <nav class="nav">
   <div class="wrap nav-inner">
     <a class="brand" href="#top">
-      <img src="assets/logo.png" alt="">
+      <img src="assets/logo-mark.png" alt="">
       <span>小黑喵阅读器</span>
     </a>
     <div class="nav-links">
@@ -383,7 +386,7 @@ footer{border-top:1px solid var(--line);background:rgba(255,255,255,.55)}
 <footer>
   <div class="wrap foot">
     <div class="foot-brand">
-      <img src="assets/logo.png" alt="">
+      <img src="assets/logo-mark.png" alt="">
       <div>
         <strong>小黑喵阅读器</strong>
         <span>轻量 Windows Markdown 阅读器</span>
