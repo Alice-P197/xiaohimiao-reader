@@ -1,9 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.2",
-  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.2/XiaoHeiMiao-Reader-v1.2.2.exe",
-  "size": 4230144,
-  "sha256": "38C6806D84CF2DE9644D5E44BF69864B0D2A723559AA049C36174BFCDBB4CFD1",
-  "notes": "侧栏改为平贴式布局，文件条目恢复彩色空心图标；展开与折叠把手移到左右竖缝并垂直居中，去掉亮白描边；修复启动顶部白条；应用图标改为黑猫金眼满幅，关联文件图标改为竖版 A4 加右下角猫标；格式工具条改为三行图标网格，补充标题、下划线、高亮、表格、分割线、脚注与数学符号；文件条目与空状态 logo 适配深色和浅色；关联图标改为竖版 A4 与右下角 logo 角标，首次启动自动注册 .md 关联。"
+  "versionCode": 6,
+  "versionName": "1.2.3",
+  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.3/XiaoHeiMiao-Reader-v1.2.3.exe",
+  "size": 4232704,
+  "sha256": "9E791DF5D29698429E469573D52EEF922D6B11A349EDCA0EA5AA6578E8109942",
+  "notes": "文档主题弹层改用跟随深色与浅色主题的细滚动条，去掉原生白色滚动条；关闭确认对话框按当前主题切换深色或浅色配色；格式工具条按下按钮时不再抢走源码选区，预览态触发格式操作会保留上次选区并切回源码，字体、字号、颜色与全部格式按钮已逐项验证。"
 }
-
