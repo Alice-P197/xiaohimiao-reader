@@ -1,8 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.0/XiaoHeiMiao-Reader-v1.2.0.exe",
-  "size": 4092416,
-  "sha256": "289B57563DD89E42C1599D880661255D7C32576B6E6A0A16FF25151923F9E525",
-  "notes": "代码块增至六套皮肤并放大字号，修正 iOS 三点与中间方框；侧栏改为圆角胶囊与无边界文件图标；页眉、页脚、页码拆成三组独立设置；更换应用与 Markdown 关联图标；退出确认改为圆角弹窗。"
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.1/XiaoHeiMiao-Reader-v1.2.1.exe",
+  "size": 4218880,
+  "sha256": "BD13E563DD5CBD5DC846C9CCB17F030439F506E73AB5B0F10E33D14A7015319D",
+  "notes": "侧栏改为平贴式布局，文件条目恢复彩色空心图标；展开与折叠把手移到左右竖缝并垂直居中，去掉亮白描边；修复启动顶部白条；应用图标改为黑猫金眼满幅，关联文件图标放大黑猫。"
 }
+
