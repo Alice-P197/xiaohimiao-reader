@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.5",
-  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.5/XiaoHeiMiao-Reader-v1.2.5.exe",
-  "size": 4238336,
-  "sha256": "D0B759C36554A43F9746018CB64605176508A3CCA5FFB51BD27E7C7276B9ECFD",
-  "notes": "左侧文件栏折叠后，图标到纸面的左侧间隙收窄，预览纸面改为左对齐；展开态保持原样。"
+  "versionCode": 9,
+  "versionName": "1.2.6",
+  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.6/XiaoHeiMiao-Reader-v1.2.6.exe",
+  "size": 4247552,
+  "sha256": "4EB19020E3C126E00AE65FFB0281BEC1ABBF15EA49135209952D31D48374FD2C",
+  "notes": "表格与长代码块不再伸出 A4 纸面；展开与折叠文件栏、右侧目录收窄，A4 纸面随窗口可用宽度放大。"
 }
