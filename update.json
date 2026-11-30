@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.3",
-  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.3/XiaoHeiMiao-Reader-v1.2.3.exe",
-  "size": 4232704,
-  "sha256": "9E791DF5D29698429E469573D52EEF922D6B11A349EDCA0EA5AA6578E8109942",
-  "notes": "文档主题弹层改用跟随深色与浅色主题的细滚动条，去掉原生白色滚动条；关闭确认对话框按当前主题切换深色或浅色配色；格式工具条按下按钮时不再抢走源码选区，预览态触发格式操作会保留上次选区并切回源码，字体、字号、颜色与全部格式按钮已逐项验证。"
+  "versionCode": 7,
+  "versionName": "1.2.4",
+  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.4/XiaoHeiMiao-Reader-v1.2.4.exe",
+  "size": 4237824,
+  "sha256": "9A206CBE220A0EA6665C68358C265F38172860BF1BE092E89799EBBDD60A099F",
+  "notes": "脚注按钮插入后，预览显示上标编号与文末注释，编号可跳转、注释可返回正文；脚注定义固定放在文末；格式工具条按“文本 / 段落 / 公式”三行重排。"
 }
