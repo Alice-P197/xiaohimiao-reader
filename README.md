@@ -1,6 +1,6 @@
 # 小黑喵阅读器 · XiaoHeiMiao Reader
 
-一款轻量的 Windows Markdown 阅读器：多标签、右侧目录、LaTeX 公式、预览与源码双模式，单文件应用约 3.1 MB。
+一款轻量的 Windows Markdown 阅读器：多标签、右侧目录、LaTeX 公式、预览与源码双模式，单文件应用约 3.90 MB。
 
 - 官网：https://alice-p197.github.io/xiaohimiao-reader/
 - 发布页：https://github.com/Alice-P197/xiaohimiao-reader/releases
@@ -15,15 +15,15 @@
 - Markdown 渲染：标题、列表、表格、引用、任务清单、图片与内链。
 - LaTeX 公式：行内与行间公式均可排版，公式字体本地加载，离线可用。
 - 双模式：预览看结果，源码改细节；源码模式带行号、语法高亮与格式工具栏。
-- 三层外观：九套文档模板、五套代码块皮肤、六套页码与页眉页脚，各自独立切换。
-- 分页与导出：A4 分页阅读，页码样式随主题切换，可直接导出带页码的 PDF。
+- 三层外观：九套文档模板、六套代码块皮肤，页眉、页脚、页码三组独立切换。
+- 分页与导出：A4 分页阅读，页眉页脚与页码随选择生效，可直接导出带页码的 PDF。
 - 本地轻量：单文件应用，文档只在本机打开，不上传云端。
 
 支持格式：`.md`、`.markdown`、`.mdown`、`.mkd`、`.txt`。
 
 ## 安装
 
-1. 打开[发布页](https://github.com/Alice-P197/xiaohimiao-reader/releases/latest)，下载 `XiaoHeiMiao-Reader-v1.1.0.exe`。
+1. 打开[发布页](https://github.com/Alice-P197/xiaohimiao-reader/releases/latest)，下载 `XiaoHeiMiao-Reader-v1.2.0.exe`。
 2. 双击运行，拖入 Markdown 文件或通过“打开”选择文件。
 
 系统要求：Windows 10 / 11（64 位）。

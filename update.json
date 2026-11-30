@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.1.0/XiaoHeiMiao-Reader-v1.1.0.exe",
-  "size": 3268608,
-  "sha256": "DED2DA8D05C11BB155D255DF87D4D61D5A2BB8990CFDA6CD829D69EC0A27B4B1",
-  "notes": "新增九套文档模板、五套代码块皮肤与六套页码/页眉页脚样式；A4 分页与 PDF 导出同步页码，帮助页重排。"
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.0/XiaoHeiMiao-Reader-v1.2.0.exe",
+  "size": 4092416,
+  "sha256": "289B57563DD89E42C1599D880661255D7C32576B6E6A0A16FF25151923F9E525",
+  "notes": "代码块增至六套皮肤并放大字号，修正 iOS 三点与中间方框；侧栏改为圆角胶囊与无边界文件图标；页眉、页脚、页码拆成三组独立设置；更换应用与 Markdown 关联图标；退出确认改为圆角弹窗。"
 }
