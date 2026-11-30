@@ -23,7 +23,7 @@
 
 ## 安装
 
-1. 打开[发布页](https://github.com/Alice-P197/xiaohimiao-reader/releases/latest)，下载 `XiaoHeiMiao-Reader-v1.2.4.exe`。
+1. 打开[发布页](https://github.com/Alice-P197/xiaohimiao-reader/releases/latest)，下载 `XiaoHeiMiao-Reader-v1.2.5.exe`。
 2. 双击运行，拖入 Markdown 文件或通过“打开”选择文件；首次启动会注册 `.md` 文件关联，若系统已有其他默认程序则不会强行抢占。
 
 系统要求：Windows 10 / 11（64 位）。
@@ -32,7 +32,7 @@
 
 下载新版本并覆盖旧的 exe 文件即可，阅读设置与窗口布局会保留。版本信息同时写入 [`update.json`](update.json)。
 
-当前 v1.2.4：脚注按钮插入后，预览显示上标编号与文末注释，编号可跳转、注释可返回正文；格式工具条按“文本 / 段落 / 公式”三行重排。
+当前 v1.2.5：左侧文件栏折叠后，图标到纸面的间隙收窄，预览纸面左对齐；展开态保持原样。
 
 ## 仓库内容
 

@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.4",
-  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.4/XiaoHeiMiao-Reader-v1.2.4.exe",
-  "size": 4237824,
-  "sha256": "9A206CBE220A0EA6665C68358C265F38172860BF1BE092E89799EBBDD60A099F",
-  "notes": "脚注按钮插入后，预览显示上标编号与文末注释，编号可跳转、注释可返回正文；脚注定义固定放在文末；格式工具条按“文本 / 段落 / 公式”三行重排。"
+  "versionCode": 8,
+  "versionName": "1.2.5",
+  "url": "https://github.com/Alice-P197/xiaohimiao-reader/releases/download/v1.2.5/XiaoHeiMiao-Reader-v1.2.5.exe",
+  "size": 4238336,
+  "sha256": "D0B759C36554A43F9746018CB64605176508A3CCA5FFB51BD27E7C7276B9ECFD",
+  "notes": "左侧文件栏折叠后，图标到纸面的左侧间隙收窄，预览纸面改为左对齐；展开态保持原样。"
 }
